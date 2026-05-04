@@ -1,0 +1,126 @@
+
+*{
+    text-align: center;
+    font-size: 22px;
+}
+li{
+    text-align: justify;
+    color: black;
+}
+img{
+    width: 250px;
+    height: 210px;
+}
+#piramidetxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+
+
+img{
+    width: 250px;
+    height: 210px;
+}
+#mausoleutxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+
+img{
+    width: 250px;
+    height: 210px; 
+}
+#zeustxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+
+
+.babilonia{
+    text-align: justify;
+}
+img{
+    width: 250px;
+    height: 210px; 
+}
+#babiloniatxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+
+
+.alexandria{
+    text-align: justify;
+}
+img{
+    width: 250px;
+    height: 210px; 
+}
+#alexandriatxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+
+.artemis{
+    text-align: justify;
+}
+img{
+    width: 250px;
+    height: 210px; 
+}
+#artemistxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+
+.rodes{
+    text-align: justify;
+}
+img{
+    width: 250px;
+    height: 210px; 
+}
+#rodestxt{
+    text-align: justify;
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(179, 250, 250);
+    width: 110px;
+    height: 40px;
+}
+p{
+    text-align: justify;
+}
+
+
